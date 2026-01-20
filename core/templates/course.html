@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <section class="hero">
+        <h2>{{ flow.title }}</h2>
+        <p>{{ level_label }} · Showing {{ items|length }} items</p>
+    </section>
+    <section class="panel">
+        <h3>Learning set</h3>
+        <div class="item-list">
+            {% for item in items %}
+                <div class="item">
+                    <div class="item-main">{{ item.english }}</div>
+                    <button class="item-toggle" type="button" onclick="this.nextElementSibling.classList.toggle('show')">
+                        Show Hindi
+                    </button>
+                    <div class="item-translation">{{ item.hindi }}</div>
+                </div>
+            {% endfor %}
+        </div>
+        <div class="nav-row">
+            <a class="cta secondary" href="{% if flow.title == 'Starter Book' %}{% url 'book-back' %}{% else %}{% url 'course-back' %}{% endif %}" {% if not has_prev %}aria-disabled="true"{% endif %}>
+                Back
+            </a>
+            <a class="cta" href="{% if flow.title == 'Starter Book' %}{% url 'book-next' %}{% else %}{% url 'course-next' %}{% endif %}" {% if not has_next %}aria-disabled="true"{% endif %}>
+                Next
+            </a>
+        </div>
+    </section>
+{% endblock %}

@@ -1,0 +1,93 @@
+{
+  "letters": [
+    {"english": "A", "hindi": "ए"},
+    {"english": "B", "hindi": "बी"},
+    {"english": "C", "hindi": "सी"},
+    {"english": "D", "hindi": "डी"},
+    {"english": "E", "hindi": "ई"},
+    {"english": "F", "hindi": "एफ"},
+    {"english": "G", "hindi": "जी"},
+    {"english": "H", "hindi": "एच"},
+    {"english": "I", "hindi": "आई"},
+    {"english": "J", "hindi": "जे"},
+    {"english": "K", "hindi": "के"},
+    {"english": "L", "hindi": "एल"},
+    {"english": "M", "hindi": "एम"},
+    {"english": "N", "hindi": "एन"},
+    {"english": "O", "hindi": "ओ"},
+    {"english": "P", "hindi": "पी"},
+    {"english": "Q", "hindi": "क्यू"},
+    {"english": "R", "hindi": "आर"},
+    {"english": "S", "hindi": "एस"},
+    {"english": "T", "hindi": "टी"},
+    {"english": "U", "hindi": "यू"},
+    {"english": "V", "hindi": "वी"},
+    {"english": "W", "hindi": "डब्ल्यू"},
+    {"english": "X", "hindi": "एक्स"},
+    {"english": "Y", "hindi": "वाई"},
+    {"english": "Z", "hindi": "ज़ेड"}
+  ],
+  "words": [
+    {"english": "hello", "hindi": "नमस्ते"},
+    {"english": "thank you", "hindi": "धन्यवाद"},
+    {"english": "water", "hindi": "पानी"},
+    {"english": "food", "hindi": "भोजन"},
+    {"english": "friend", "hindi": "दोस्त"},
+    {"english": "family", "hindi": "परिवार"},
+    {"english": "city", "hindi": "शहर"},
+    {"english": "school", "hindi": "विद्यालय"},
+    {"english": "market", "hindi": "बाज़ार"},
+    {"english": "book", "hindi": "किताब"},
+    {"english": "work", "hindi": "काम"},
+    {"english": "home", "hindi": "घर"},
+    {"english": "music", "hindi": "संगीत"},
+    {"english": "morning", "hindi": "सुबह"},
+    {"english": "evening", "hindi": "शाम"}
+  ],
+  "phrases": [
+    {"english": "good morning", "hindi": "सुप्रभात"},
+    {"english": "how are you", "hindi": "आप कैसे हैं"},
+    {"english": "see you soon", "hindi": "जल्द मिलते हैं"},
+    {"english": "please sit here", "hindi": "कृपया यहाँ बैठिए"},
+    {"english": "I need help", "hindi": "मुझे मदद चाहिए"},
+    {"english": "where is the station", "hindi": "स्टेशन कहाँ है"},
+    {"english": "this is my friend", "hindi": "यह मेरा दोस्त है"},
+    {"english": "can you repeat", "hindi": "क्या आप दोहरा सकते हैं"},
+    {"english": "what is your name", "hindi": "आपका नाम क्या है"},
+    {"english": "I am learning", "hindi": "मैं सीख रहा हूँ"}
+  ],
+  "sentences": [
+    {"english": "I like to read in the morning.", "hindi": "मुझे सुबह पढ़ना पसंद है।"},
+    {"english": "The market is close to my house.", "hindi": "बाज़ार मेरे घर के पास है।"},
+    {"english": "She drinks water after work.", "hindi": "वह काम के बाद पानी पीती है।"},
+    {"english": "We are meeting friends at school.", "hindi": "हम स्कूल में दोस्तों से मिल रहे हैं।"},
+    {"english": "They walk together in the evening.", "hindi": "वे शाम को साथ चलते हैं।"},
+    {"english": "I am happy to learn new words.", "hindi": "मुझे नए शब्द सीखना अच्छा लगता है।"},
+    {"english": "He keeps his book on the table.", "hindi": "वह अपनी किताब मेज़ पर रखता है।"},
+    {"english": "We cook food for the family.", "hindi": "हम परिवार के लिए भोजन बनाते हैं।"},
+    {"english": "The city feels quiet at night.", "hindi": "शहर रात में शांत लगता है।"},
+    {"english": "I call my friend every weekend.", "hindi": "मैं हर सप्ताहांत अपने दोस्त को कॉल करता हूँ।"}
+  ],
+  "paragraphs": [
+    {
+      "english": "Every morning I open my window and listen to the street. The city wakes up slowly, and the air feels fresh. I like to read a few pages before work. It keeps my mind calm.",
+      "hindi": "हर सुबह मैं अपनी खिड़की खोलता हूँ और सड़क की आवाज़ सुनता हूँ। शहर धीरे-धीरे जागता है और हवा ताज़ा लगती है। मुझे काम से पहले कुछ पन्ने पढ़ना पसंद है। इससे मेरा मन शांत रहता है।"
+    },
+    {
+      "english": "On weekends, my friends and I visit the market. We buy fruit, talk about our week, and enjoy the music from small shops. It is a simple routine, but it makes me happy.",
+      "hindi": "सप्ताहांत में मैं और मेरे दोस्त बाज़ार जाते हैं। हम फल खरीदते हैं, अपने सप्ताह की बात करते हैं और छोटी दुकानों से आने वाला संगीत सुनते हैं। यह एक सरल दिनचर्या है, लेकिन यह मुझे खुश करती है।"
+    },
+    {
+      "english": "My family eats together at night. We share stories, help each other, and plan for the next day. These moments help us stay close.",
+      "hindi": "मेरा परिवार रात में साथ भोजन करता है। हम कहानियाँ साझा करते हैं, एक-दूसरे की मदद करते हैं और अगले दिन की योजना बनाते हैं। ये पल हमें करीब रखते हैं।"
+    },
+    {
+      "english": "When I travel, I carry a small notebook. I write new words and try to use them in sentences. It makes learning feel natural.",
+      "hindi": "जब मैं यात्रा करता हूँ, तो मैं एक छोटी नोटबुक साथ रखता हूँ। मैं नए शब्द लिखता हूँ और उन्हें वाक्यों में इस्तेमाल करने की कोशिश करता हूँ। इससे सीखना स्वाभाविक लगता है।"
+    },
+    {
+      "english": "In the evening, I walk near the river. The water reflects the lights, and the sky changes color. It is my favorite time of day.",
+      "hindi": "शाम को मैं नदी के पास चलता हूँ। पानी रोशनी को प्रतिबिंबित करता है और आकाश का रंग बदलता है। यह दिन का मेरा पसंदीदा समय है।"
+    }
+  ]
+}

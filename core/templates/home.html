@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <section class="hero">
+        <h2>Build comprehension, step by step.</h2>
+        <p>
+            Polylogue helps you learn English through gradual exposure. Start with letters, move through
+            words and phrases, and eventually read paragraphs without instant translation.
+        </p>
+        <div class="cta-row">
+            <a class="cta" href="{% url 'starter-course' %}">Start the starter course</a>
+            <a class="cta secondary" href="#">Upload a PDF</a>
+        </div>
+    </section>
+    <section class="panel-grid">
+        <div class="panel">
+            <h3>Default flow</h3>
+            <p>Five items at a time, with comfort checks before each new level.</p>
+        </div>
+        <div class="panel">
+            <h3>Tap to translate</h3>
+            <p>Reveal Hindi only when you need it, and add personal notes.</p>
+        </div>
+        <div class="panel">
+            <h3>Personal library</h3>
+            <p>Turn your own PDFs into a guided learning flow.</p>
+        </div>
+    </section>
+{% endblock %}
