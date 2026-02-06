@@ -1,43 +1,93 @@
 # Polylogue
 
-Polylogue is a language learning app that helps you build comprehension step by step, moving from letters to paragraphs. The MVP focuses on a single-user learning flow and persistent progress, with support for learning from a built-in course or a user-uploaded PDF.
+Polylogue is a Python/Django language-learning app focused on comprehension-first learning.
+For this MVP, the learner knows Hindi and learns English through progressive exposure:
+letters -> words -> phrases -> sentences -> paragraphs.
 
-## MVP Features
-- Single user, no login
-- Default learning flow: letters -> words -> phrases -> sentences -> paragraphs
-- Starter book for paragraph-level practice
-- Tap words to reveal Hindi translation
-- Add personal notes per word
-- Progress saved per flow (resume from last position)
-- PDF upload creates a separate learning flow
+## Current Status
+The repository already includes:
+- Django project and app scaffold
+- Yellow/navy themed UI
+- Starter course and starter book screens
+- 5-item navigation with progress persistence
+- Basic Hindi reveal for each item
+- SQLite models for flows, progress, and notes
+
+The detailed phased plan is in `Plan.md`.
+
+## MVP Goal
+Deliver a basic local prototype where a learner:
+- Selects English (target) and Hindi (known)
+- Learns in levels with comfort checks before promotion
+- Gets optional translation support (word tap + full page toggle)
+- Adds personal notes for words
+- Uses alphabet pronunciation audio
+- Can upload a PDF to create a custom learning flow
 
 ## Tech Stack
-- Django
-- HTMX
-- SQLite (progress and notes)
-- JSON (static content)
+- Python 3.9+
+- Django 4.2.x
+- SQLite
+- HTMX (UI interaction)
+- JSON content seeds
 
-## Local Setup
-1) Create and activate a virtual environment
-2) Install dependencies
-3) Run migrations
-4) Start the development server
+## Project Structure
+- `polylogue/` Django project config
+- `core/` main app (models, views, templates)
+- `data/default_course.json` starter course content
+- `data/starter_book.json` starter reading content
+- `Plan.md` step-by-step build plan
 
-## How It Works
-- Choose a flow from the left panel
-- Each page shows 5 items with Next/Back navigation
-- Progress saves on Next/Back
-- Tap a word to reveal the Hindi translation and add a note
-- Use the translation toggle to reveal the full page
+## Local Installation
+1. Create virtual environment:
+```bash
+python3 -m venv .venv
+```
+2. Activate environment:
+```bash
+source .venv/bin/activate
+```
+3. Install dependency:
+```bash
+pip install "Django>=4.2,<5"
+```
+4. Create env config:
+```bash
+cp .env.example .env
+```
+5. Run migrations:
+```bash
+set -a; source .env; set +a; python manage.py migrate
+```
+6. Start dev server:
+```bash
+set -a; source .env; set +a; python manage.py runserver
+```
+7. Open:
+```text
+http://127.0.0.1:8000/
+```
 
-## PDF Flow (MVP)
-- Upload a simple English PDF
-- The app extracts plain text, chunks it into learning units, and creates a new flow
-- Processing runs in the background and appears in the left panel when ready
+## Security Notes
+- Secrets are loaded from environment variables (not hardcoded in code).
+- `.env` is ignored by git; commit `.env.example` only.
+- Do not commit private keys, tokens, or production credentials.
 
-## Roadmap
-- Audio pronunciation
-- User accounts
-- Layout-accurate PDF rendering
-- Multi-language pairs
-- Android WebView wrapper
+## Current Usage
+- Home page shows available learning flows
+- `Starter Course` runs letter/word/phrase/sentence/paragraph pages
+- `Starter Book` provides paragraph reading practice
+- `Next` and `Back` update persisted progress
+
+## What We Build Next (Immediate)
+1. Add onboarding for language pair selection (English <- Hindi).
+2. Add comfort checkpoint prompts between levels.
+3. Add adaptive repetition if user is not comfortable.
+4. Add word-level interactions for sentences/paragraphs.
+5. Add alphabet pronunciation audio.
+6. Add PDF upload and text chunking pipeline.
+
+## Contributing (MVP Phase)
+- Keep changes incremental and testable.
+- Prefer shipping one phase at a time from `Plan.md`.
+- Validate the app locally after each phase.
